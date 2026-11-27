@@ -1,0 +1,39 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/build/
+
+# Local data and model artifacts (raw data must remain local)
+datasets/raw/**
+datasets/intermediate/**
+datasets/processed/**
+datasets/external/**
+model_artifacts/**
+!datasets/**/.gitkeep
+!model_artifacts/**/.gitkeep
+
+# Local tooling / OS
+.chart-data-*/
+.codex-build/
+documentation/reports/rendered/
+documentation/reports/rendered_slides/
+documentation/reports/*_QA.pdf
+~$*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
